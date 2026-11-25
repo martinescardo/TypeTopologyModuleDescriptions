@@ -102,6 +102,7 @@ VARIANTS = {
     "Simcha van Collem": ["Simcha van Collem"],
     "Thierry Coquand": ["Thierry Coquand"],
     "Vincent Rahli": ["Vincent Rahli"],
+    "Theo Hepburn": ["Theo Hepburn"],
 }
 
 # The identity a commit is authored under -> canonical name. Add a line here
@@ -120,6 +121,7 @@ GIT_ALIAS = {
     "Jonathan Sterling": "Jon Sterling",
     "Bruno da Rocha Paiva": "Bruno Paiva",
     "Jakub Opršal": "Jakub Oprsal",
+    "TheoXIII": "Theo Hepburn",
 }
 
 # People who have committed a stray fix but are not TypeTopology contributors,

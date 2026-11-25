@@ -187,16 +187,16 @@ same searches are
 
 ## Repository statistics
 
-The counts below were taken on <!--#date-->20th November 2026<!--/#-->, over
+The counts below were taken on <!--#date-->25th November 2026<!--/#-->, over
 the Agda files tracked by git in the directories source and cubical.
 
 | what is counted | count |
 | --- | ---: |
-| Agda files | <!--#files-->1,028<!--/#--> |
-| Lines, including comments and blank lines | <!--#lines-->311,411<!--/#--> |
-| Lines that are not blank | <!--#nonblank-->241,948<!--/#--> |
+| Agda files | <!--#files-->1,031<!--/#--> |
+| Lines, including comments and blank lines | <!--#lines-->313,487<!--/#--> |
+| Lines that are not blank | <!--#nonblank-->243,503<!--/#--> |
 | Directories | <!--#dirs-->62<!--/#--> |
-| Contributors | <!--#contributors-->36<!--/#--> |
+| Contributors | <!--#contributors-->37<!--/#--> |
 
 Of the <!--#dirs-->62<!--/#--> directories, <!--#indexed-->60<!--/#--> are
 imported by [index](https://www.cs.bham.ac.uk/~mhe/TypeTopology/index.html)
@@ -215,19 +215,19 @@ directory that is meant here and throughout.
 <!-- ttstats:directories -->
 | directory | files | lines | share |
 | --- | ---: | ---: | ---: |
-| [Ordinals](#ordinals) | 75 | 34,341 | 11.1% |
-| [Locales](#locales) | 90 | 31,163 | 10.1% |
+| [Ordinals](#ordinals) | 75 | 34,341 | 11.0% |
+| [Locales](#locales) | 93 | 31,778 | 10.2% |
 | [UF](#uf) | 80 | 27,344 | 8.8% |
-| [TypeTopology](#typetopology) | 39 | 24,650 | 8.0% |
+| [TypeTopology](#typetopology) | 39 | 24,650 | 7.9% |
 | [DomainTheory](#domaintheory) | 44 | 19,288 | 6.2% |
 | [TWA](#twa) | 33 | 11,056 | 3.6% |
-| [InjectiveTypes](#injectivetypes) | 19 | 10,910 | 3.6% |
-| [MGS](#mgs) | 30 | 9,301 | 3.0% |
-| [Games](#games) | 26 | 8,396 | 2.7% |
+| [InjectiveTypes](#injectivetypes) | 19 | 10,910 | 3.5% |
+| [MGS](#mgs) | 30 | 10,331 | 3.3% |
+| [Games](#games) | 26 | 8,405 | 2.7% |
 | [Groups](#groups) | 27 | 7,699 | 2.5% |
 | [EffectfulForcing](#effectfulforcing) | 27 | 7,422 | 2.4% |
 | [C-Spaces](#c-spaces) | 38 | 7,415 | 2.4% |
-| others | 500 | 112,426 | 36.2% |
+| others | 500 | 112,848 | 36.0% |
 <!-- /ttstats:directories -->
 
 [Table of contents](#table-of-contents)
@@ -241,7 +241,7 @@ former and current students, collaborators, and people doing their own
 work.
 
 To put numbers on this, the table below gives the share of
-the <!--#files-->1,028<!--/#--> Agda files of the repository that is due to
+the <!--#files-->1,031<!--/#--> Agda files of the repository that is due to
 each of us, counted in two ways. The first column attributes each file to
 the authors named in its header, splitting a file equally when it names
 several, and resolves the few files with no name in the header by the git
@@ -253,23 +253,23 @@ last change to each line.
 | | by header | by blame |
 | --- | ---: | ---: |
 | Martin Escardo | 47.2% | 55.2% |
-| Tom de Jong | 11.8% | 14.4% |
-| Ayberk Tosun | 11.1% | 11.1% |
-| Andrew Sneap | 5.0% | 4.0% |
+| Tom de Jong | 11.8% | 14.3% |
+| Ayberk Tosun | 11.3% | 11.3% |
+| Andrew Sneap | 5.1% | 4.0% |
 | Chuangjie Xu | 4.2% | 3.0% |
 | Todd Waugh Ambridge | 3.5% | 2.5% |
-| Ian Ray | 2.9% | 3.2% |
-| Paulo Oliva | 2.8% | 0.0% |
+| Ian Ray | 2.8% | 3.2% |
+| Paulo Oliva | 2.7% | 0.0% |
 | Nicolai Kraus | 1.5% | 0.3% |
 | Jon Sterling | 1.4% | 1.1% |
 | Fredrik Nordvall Forsberg | 1.4% | 0.0% |
 | Anna Williams | 1.0% | 1.1% |
 | Ettore Aldrovandi | 1.0% | 1.4% |
 | Brendan Hart | 1.0% | 0.0% |
-| others | 4.8% | 3.1% |
+| others | 4.8% | 3.3% |
 <!-- /ttstats:contributors -->
 
-The table was last updated on <!--#date-->20th November 2026<!--/#-->. It
+The table was last updated on <!--#date-->25th November 2026<!--/#-->. It
 names only those of us who reach 1% in at least one of the two columns, and
 so it is not a list of contributors. The [full
 list](https://github.com/martinescardo/TypeTopology/blob/master/README.md#current-typetopology-contributors-in-alphabetical-order-of-first-name)
@@ -869,6 +869,9 @@ By Martin Escardo and Paulo Oliva.
 
 **Publications.**
 
+1. M.H. Escardó and P. Oliva, "Alpha-Beta Pruning via Monadic Continuations",
+   preprint, 2026, [arXiv:2611.32320](https://arxiv.org/abs/2611.32320).
+
 1. M.H. Escardó and P. Oliva, "Higher-order games with dependent types",
    Theoretical Computer Science 974, 2023, 114111, [doi:10.1016/j.tcs.2023.114111](https://doi.org/10.1016/j.tcs.2023.114111), [arXiv:2212.07735](https://arxiv.org/abs/2212.07735).
 
@@ -1099,7 +1102,9 @@ The development also includes formal topology, following Sara Negri's
 "Continuous domains as formal spaces" (Mathematical Structures in Computer
 Science, 2002, [doi:10.1017/S0960129501003450](https://doi.org/10.1017/S0960129501003450)).
 Formal topologies and quasi formal topologies are defined as there, with
-morphisms given by relations, and each forms a precategory.
+morphisms given by relations, and each forms a precategory. The covering
+relation of a formal topology defines a nucleus on the localic filter
+completion, which is the frame of downward-closed subsets of a poset.
 
 By Ayberk Tosun.
 
@@ -1214,8 +1219,8 @@ common factors, parity, a binary representation, and truncation principles
 for finding roots and least elements, together with the universal property
 of ℕ.
 
-By Martin Escardo, Andrew Sneap, Lane Biocini, Tom de Jong, Chuangjie Xu and
-Fredrik Nordvall Forsberg.
+By Martin Escardo, Andrew Sneap, Theo Hepburn, Lane Biocini, Tom de Jong,
+Chuangjie Xu and Fredrik Nordvall Forsberg.
 
 [Table of contents](#table-of-contents)
 
@@ -2482,6 +2487,7 @@ repository.
 * [Evan Cavallo](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Evan%20Cavallo) (contributor)
 * [Arthur Cayley](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Cayley&c=1)
 * [James Chapman](https://www.cs.bham.ac.uk/~mhe/TypeTopology/RelativeMonadOnStructuredTypes.index.html)
+* [J. Daniel Christensen](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Christensen&c=1)
 * [Alonzo Church](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Church&c=1)
 * [John Conway](https://www.cs.bham.ac.uk/~mhe/TypeTopology/Games.Discussion.html)
 * [Thierry Coquand](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Thierry%20Coquand) (contributor)
@@ -2513,6 +2519,7 @@ repository.
 * [Brendan Hart](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Brendan%20Hart) (contributor)
 * [Felix Hausdorff](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Hausdorff&c=1)
 * [Michael Hedberg](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Hedberg&c=1)
+* [Theo Hepburn](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Theo%20Hepburn) (contributor)
 * [Arend Heyting](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Heyting&c=1)
 * [Denis Higgs](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Higgs&c=1)
 * [Peter Hilton](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Hilton&c=1)
@@ -2550,6 +2557,7 @@ repository.
 * [Anders Mörtberg](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=M%C3%B6rtberg&c=1)
 * [Joan Moschovakis](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Moschovakis&c=1)
 * [Guillaume Munch-Maccagnoni](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Munch-Maccagnoni&c=1)
+* [Sara Negri](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Negri&c=1)
 * [Fredrik Nordvall Forsberg](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Fredrik%20Nordvall%20Forsberg) (contributor)
 * [Ulf Norell](https://www.cs.bham.ac.uk/~mhe/TypeTopology/TypeTopology.DecidabilityOfNonContinuity.html)
 * [Kelton OBrien](https://www.cs.bham.ac.uk/~mhe/TypeTopologySearch.html#q=Kelton%20OBrien) (contributor)
