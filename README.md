@@ -187,14 +187,14 @@ same searches are
 
 ## Repository statistics
 
-The counts below were taken on <!--#date-->25th November 2026<!--/#-->, over
+The counts below were taken on <!--#date-->3rd December 2026<!--/#-->, over
 the Agda files tracked by git in the directories source and cubical.
 
 | what is counted | count |
 | --- | ---: |
-| Agda files | <!--#files-->1,031<!--/#--> |
-| Lines, including comments and blank lines | <!--#lines-->313,487<!--/#--> |
-| Lines that are not blank | <!--#nonblank-->243,503<!--/#--> |
+| Agda files | <!--#files-->1,034<!--/#--> |
+| Lines, including comments and blank lines | <!--#lines-->315,387<!--/#--> |
+| Lines that are not blank | <!--#nonblank-->245,033<!--/#--> |
 | Directories | <!--#dirs-->62<!--/#--> |
 | Contributors | <!--#contributors-->37<!--/#--> |
 
@@ -215,19 +215,19 @@ directory that is meant here and throughout.
 <!-- ttstats:directories -->
 | directory | files | lines | share |
 | --- | ---: | ---: | ---: |
-| [Ordinals](#ordinals) | 75 | 34,341 | 11.0% |
-| [Locales](#locales) | 93 | 31,778 | 10.2% |
-| [UF](#uf) | 80 | 27,344 | 8.8% |
+| [Ordinals](#ordinals) | 76 | 34,535 | 11.0% |
+| [Locales](#locales) | 93 | 31,778 | 10.1% |
+| [UF](#uf) | 80 | 27,362 | 8.7% |
 | [TypeTopology](#typetopology) | 39 | 24,650 | 7.9% |
 | [DomainTheory](#domaintheory) | 44 | 19,288 | 6.2% |
 | [TWA](#twa) | 33 | 11,056 | 3.6% |
 | [InjectiveTypes](#injectivetypes) | 19 | 10,910 | 3.5% |
 | [MGS](#mgs) | 30 | 10,331 | 3.3% |
-| [Games](#games) | 26 | 8,405 | 2.7% |
-| [Groups](#groups) | 27 | 7,699 | 2.5% |
+| [Groups](#groups) | 29 | 9,405 | 3.0% |
+| [Games](#games) | 26 | 8,404 | 2.7% |
 | [EffectfulForcing](#effectfulforcing) | 27 | 7,422 | 2.4% |
 | [C-Spaces](#c-spaces) | 38 | 7,415 | 2.4% |
-| others | 500 | 112,848 | 36.0% |
+| others | 500 | 112,831 | 35.8% |
 <!-- /ttstats:directories -->
 
 [Table of contents](#table-of-contents)
@@ -241,7 +241,7 @@ former and current students, collaborators, and people doing their own
 work.
 
 To put numbers on this, the table below gives the share of
-the <!--#files-->1,031<!--/#--> Agda files of the repository that is due to
+the <!--#files-->1,034<!--/#--> Agda files of the repository that is due to
 each of us, counted in two ways. The first column attributes each file to
 the authors named in its header, splitting a file equally when it names
 several, and resolves the few files with no name in the header by the git
@@ -252,11 +252,11 @@ last change to each line.
 <!-- ttstats:contributors -->
 | | by header | by blame |
 | --- | ---: | ---: |
-| Martin Escardo | 47.2% | 55.2% |
-| Tom de Jong | 11.8% | 14.3% |
-| Ayberk Tosun | 11.3% | 11.3% |
-| Andrew Sneap | 5.1% | 4.0% |
-| Chuangjie Xu | 4.2% | 3.0% |
+| Martin Escardo | 47.2% | 55.4% |
+| Tom de Jong | 11.7% | 14.2% |
+| Ayberk Tosun | 11.2% | 11.2% |
+| Andrew Sneap | 5.1% | 3.9% |
+| Chuangjie Xu | 4.2% | 2.9% |
 | Todd Waugh Ambridge | 3.5% | 2.5% |
 | Ian Ray | 2.8% | 3.2% |
 | Paulo Oliva | 2.7% | 0.0% |
@@ -266,10 +266,10 @@ last change to each line.
 | Anna Williams | 1.0% | 1.1% |
 | Ettore Aldrovandi | 1.0% | 1.4% |
 | Brendan Hart | 1.0% | 0.0% |
-| others | 4.8% | 3.3% |
+| others | 5.1% | 3.2% |
 <!-- /ttstats:contributors -->
 
-The table was last updated on <!--#date-->25th November 2026<!--/#-->. It
+The table was last updated on <!--#date-->3rd December 2026<!--/#-->. It
 names only those of us who reach 1% in at least one of the two columns, and
 so it is not a list of contributors. The [full
 list](https://github.com/martinescardo/TypeTopology/blob/master/README.md#current-typetopology-contributors-in-alphabetical-order-of-first-name)
@@ -888,6 +888,16 @@ groups, and specific examples such as the symmetric groups and the modular
 group. There are also group actions and torsors, automorphism groups, the
 opposite group, and a development of large groups.
 
+A module follows the paper "There are more groups in the next universe", by
+Marc Bezem, Thierry Coquand, Peter Dybjer and Martin Escardo, item by item.
+For any universe 𝓤, there is a group in the next universe 𝓤⁺ that is
+isomorphic to no group in 𝓤, and likewise for types, sets, pointed types,
+magmas, monoids and groups over setoids. The group is the free group on a
+large, locally small set, constructed both with and without set quotients.
+A group structure on the type of ordinals, on the type of iterative sets, or
+on the set truncation of the universe gives excluded middle, by an argument
+adapted from Booij, Escardo, Lumsdaine and Shulman.
+
 By Martin Escardo, Lane Biocini, Ettore Aldrovandi, Keri D'Angelo, Marc
 Bezem, Thierry Coquand and Peter Dybjer.
 
@@ -1338,12 +1348,15 @@ each of them implies excluded middle. Shulman observed that this is so if
 every subset of an ordinal is an ordinal. Following Swan, it is so if every
 set can be inductively well-ordered, and again if every discrete ordinal is
 trichotomous. Other examples include various claims about either ordinary or
-Hessenberg addition, such as monotonicity. Trichotomy and total
-separatedness both fail in general. The inductive well-ordering principle is
-in fact equivalent to the axiom of choice, which gives that every set can be
-well-ordered, and conversely. The Burali-Forti argument is used to show that
-the embedding of a universe into its successor is not an equivalence, and
-likewise for the types of sets, magmas, monoids and groups.
+Hessenberg addition, such as monotonicity. A group structure on the type of
+ordinals gives excluded middle, and so does a group structure on the type Ω
+of truth values, by a proof that uses inverses and is simpler than the proof
+in [Higgs](#higgs) from a left-cancellable monoid structure. Trichotomy and
+total separatedness both fail in general. The inductive well-ordering
+principle is in fact equivalent to the axiom of choice, which gives that
+every set can be well-ordered, and conversely. The Burali-Forti argument is
+used to show that the embedding of a universe into its successor is not an
+equivalence, and likewise for the types of sets, magmas, monoids and groups.
 
 Sums of ordinal-indexed families are constructed with the lexicographic
 order for families indexed by an ordinal with a top element, and it is
